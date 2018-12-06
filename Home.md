@@ -1,3 +1,5 @@
+**Go [[here|TestPage 9000]] for the test page.**
+
 ![bee2](https://raw.githubusercontent.com/BenVlodgi/BEE2.4/master/bee2.ico)
 
 
